@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
+
+body {
+    background-color: white;
+    color: black;
+}
+
+h1 {
+    color: black; 
+    font-family: Parisienne;
+    weight: bold;
+    background-color: #A0DEDE;
+    border-radius: 10px; 
+
+    padding: 5px; 
+  
+  
+}
+
+h2 {
+    color: slateblue;
+    font-family: "Georgia";
+    font-size: 28px;
+}
+
+h3 {
+    color: #113261;
+    font-family: "Georgia";
+    font-size: 16px;
+ 
+}
+
+section {
+      padding-bottom: 50px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid slateblue;
+}
+
+section section {
+    border: 5px solid slateblue;
+    padding: 10px;
+    border-radius: 10px; 
+    background-color: #CFAADD;
+}
+
+blockquote p {
+      font-size: 28px;
+      font-style: italic
+}
+
+blockquote cite {
+      font-family: "Georgia";
+      font-style: normal;
+      font-size: 15px;
+      text-align: right;
+      display:block; 
+}
