@@ -1,0 +1,926 @@
+<html>
+    <head>
+<title>My Portfolio</title>
+<link rel="stylesheet" href="website.css" />
+
+<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+<link rel="manifest" href="favicon/site.webmanifest">
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B945EKZXFS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-B945EKZXFS');
+</script>
+    </head>
+    <body>
+        <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Mallory Evans - Journalism Portfolio</title>
+                <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+                <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+                <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Lato:wght@300;400;500&display=swap" rel="stylesheet">
+                <style>
+                    :root {
+                        --primary-cream: #faf8f3;
+                        --soft-sage: #e8f0e8;
+                        --dusty-rose: #f2e6e6;
+                        --lavender-mist: #f0f0f5;
+                        --warm-beige: #f5f2ed;
+                        --sage-green: #9db5a1;
+                        --dusty-pink: #d4a574;
+                        --soft-gray: #8b8b8b;
+                        --charcoal: #4a4a4a;
+                        --text-primary: #3c3c3c;
+                    }
+            
+                    * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                    }
+            
+                    body {
+                        font-family: 'Lato', sans-serif;
+                        line-height: 1.7;
+                        color: var(--text-primary);
+                        background: var(--primary-cream);
+                    }
+            
+                    .hero-section {
+                        background: 
+                            linear-gradient(rgba(240, 240, 245, 0.85), rgba(232, 240, 232, 0.85)),
+                            url('https://images.unsplash.com/photo-1494522855154-9297ac14b55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
+                        min-height: 100vh;
+                        display: flex;
+                        align-items: center;
+                        position: relative;
+                    }
+            
+                    .hero-content {
+                        text-align: center;
+                        position: relative;
+                        z-index: 2;
+                        background: rgba(255, 255, 255, 0.9);
+                        padding: 60px 40px;
+                        border-radius: 0;
+                        backdrop-filter: blur(10px);
+                        box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+                    }
+            
+                    .hero-title {
+                        font-family: 'Cormorant Garamond', serif;
+                        font-size: 4.5rem;
+                        font-weight: 300;
+                        margin-bottom: 1rem;
+                        color: var(--charcoal);
+                        letter-spacing: 2px;
+                    }
+            
+                    .hero-subtitle {
+                        font-size: 1.1rem;
+                        font-weight: 300;
+                        margin-bottom: 3rem;
+                        color: var(--soft-gray);
+                        letter-spacing: 1px;
+                        text-transform: uppercase;
+                    }
+            
+                    .divider-line {
+                        width: 80px;
+                        height: 1px;
+                        background: var(--sage-green);
+                        margin: 2rem auto;
+                    }
+            
+                    .cta-button {
+                        background: transparent;
+                        color: var(--charcoal);
+                        padding: 15px 40px;
+                        border: 1px solid var(--sage-green);
+                        border-radius: 0;
+                        font-weight: 400;
+                        text-decoration: none;
+                        display: inline-block;
+                        transition: all 0.4s ease;
+                        letter-spacing: 1px;
+                        text-transform: uppercase;
+                        font-size: 0.9rem;
+                    }
+            
+                    .cta-button:hover {
+                        background: var(--sage-green);
+                        color: white;
+                        transform: translateY(-1px);
+                    }
+            
+                    .section-title {
+                        font-family: 'Cormorant Garamond', serif;
+                        font-size: 3rem;
+                        color: var(--charcoal);
+                        margin-bottom: 4rem;
+                        text-align: center;
+                        font-weight: 300;
+                        letter-spacing: 1px;
+                    }
+            
+                    .bio-section {
+                        padding: 100px 0;
+                        background: var(--dusty-rose);
+                    }
+            
+                    .bio-container {
+                        max-width: 800px;
+                        margin: 0 auto;
+                        background: white;
+                        padding: 60px;
+                        border-radius: 0;
+                        box-shadow: 0 20px 60px rgba(0,0,0,0.06);
+                    }
+            
+                    .bio-text {
+                        font-size: 1.05rem;
+                        line-height: 1.8;
+                        color: var(--text-primary);
+                        margin-bottom: 1.5rem;
+                    }
+            
+                    .bio-text:first-of-type::first-letter {
+                        font-family: 'Cormorant Garamond', serif;
+                        font-size: 4rem;
+                        font-weight: 400;
+                        float: left;
+                        line-height: 1;
+                        margin-right: 8px;
+                        margin-top: 4px;
+                        color: var(--sage-green);
+                    }
+            
+                    .work-section {
+                        padding: 100px 0;
+                        background: var(--warm-beige);
+                    }
+            
+                    .projects-section {
+                        padding: 100px 0;
+                        background: var(--lavender-mist);
+                    }
+            
+                    .project-item {
+                        background: white;
+                        padding: 40px;
+                        margin-bottom: 2rem;
+                        box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+                        transition: all 0.4s ease;
+                    }
+            
+                    .project-item:hover {
+                        transform: translateX(10px);
+                        box-shadow: 0 15px 50px rgba(0,0,0,0.12);
+                    }
+            
+                    .project-title {
+                        font-family: 'Cormorant Garamond', serif;
+                        font-size: 1.8rem;
+                        color: var(--charcoal);
+                        margin-bottom: 10px;
+                        font-weight: 400;
+                    }
+            
+                    .project-meta {
+                        color: var(--sage-green);
+                        font-size: 0.9rem;
+                        margin-bottom: 15px;
+                        text-transform: uppercase;
+                        letter-spacing: 0.5px;
+                    }
+            
+                    .project-description {
+                        color: var(--soft-gray);
+                        line-height: 1.7;
+                        margin-bottom: 20px;
+                    }
+            
+                    .project-tags {
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 10px;
+                    }
+            
+                    .project-tag {
+                        background: var(--soft-sage);
+                        color: var(--charcoal);
+                        padding: 5px 15px;
+                        border-radius: 20px;
+                        font-size: 0.85rem;
+                        font-weight: 400;
+                    }
+            
+                    .resume-section {
+                        padding: 100px 0;
+                        background: var(--dusty-rose);
+                    }
+            
+                    .resume-container {
+                        max-width: 900px;
+                        margin: 0 auto;
+                        background: white;
+                        padding: 60px;
+                        box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+                    }
+            
+                    .resume-header {
+                        text-align: center;
+                        margin-bottom: 50px;
+                        padding-bottom: 30px;
+                        border-bottom: 1px solid var(--sage-green);
+                    }
+            
+                    .resume-category {
+                        margin-bottom: 40px;
+                    }
+            
+                    .resume-category-title {
+                        font-family: 'Cormorant Garamond', serif;
+                        font-size: 1.8rem;
+                        color: var(--charcoal);
+                        margin-bottom: 25px;
+                        font-weight: 400;
+                    }
+            
+                    .resume-item {
+                        margin-bottom: 25px;
+                        padding-bottom: 25px;
+                        border-bottom: 1px solid #f0f0f0;
+                    }
+            
+                    .resume-item:last-child {
+                        border-bottom: none;
+                    }
+            
+                    .resume-item-title {
+                        font-weight: 500;
+                        color: var(--charcoal);
+                        margin-bottom: 5px;
+                    }
+            
+                    .resume-item-meta {
+                        color: var(--sage-green);
+                        font-size: 0.9rem;
+                        margin-bottom: 10px;
+                    }
+            
+                    .resume-item-description {
+                        color: var(--soft-gray);
+                        line-height: 1.6;
+                    }
+            
+                    .download-resume-btn {
+                        background: var(--sage-green);
+                        color: white;
+                        padding: 12px 35px;
+                        border: none;
+                        text-decoration: none;
+                        display: inline-block;
+                        transition: all 0.3s ease;
+                        letter-spacing: 1px;
+                        text-transform: uppercase;
+                        font-size: 0.9rem;
+                        margin-top: 20px;
+                    }
+            
+                    .download-resume-btn:hover {
+                        background: var(--dusty-pink);
+                        color: white;
+                        transform: translateY(-2px);
+                    }
+            
+                    footer {
+                        background: var(--charcoal);
+                        color: white;
+                        padding: 40px 0 20px;
+                        text-align: center;
+                    }
+            
+                    .footer-content {
+                        max-width: 800px;
+                        margin: 0 auto;
+                    }
+            
+                    .footer-brand {
+                        font-family: 'Cormorant Garamond', serif;
+                        font-size: 1.5rem;
+                        margin-bottom: 20px;
+                        color: white;
+                    }
+            
+                    .footer-links {
+                        display: flex;
+                        justify-content: center;
+                        gap: 2rem;
+                        margin-bottom: 20px;
+                        flex-wrap: wrap;
+                    }
+            
+                    .footer-link {
+                        color: rgba(255, 255, 255, 0.7);
+                        text-decoration: none;
+                        font-size: 0.9rem;
+                        transition: color 0.3s ease;
+                    }
+            
+                    .footer-link:hover {
+                        color: var(--sage-green);
+                    }
+            
+                    .footer-divider {
+                        width: 60px;
+                        height: 1px;
+                        background: rgba(255, 255, 255, 0.3);
+                        margin: 20px auto;
+                    }
+            
+                    .footer-copyright {
+                        color: rgba(255, 255, 255, 0.5);
+                        font-size: 0.85rem;
+                    }
+            
+                    .work-grid {
+                        display: grid;
+                        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+                        gap: 2rem;
+                        margin-top: 3rem;
+                    }
+            
+                    .work-card {
+                        background: white;
+                        transition: all 0.4s ease;
+                        text-align: center;
+                        border: none;
+                        box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+                    }
+            
+                    .work-card:hover {
+                        transform: translateY(-8px);
+                        box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+                    }
+            
+                    .work-card-image {
+                        height: 250px;
+                        position: relative;
+                        overflow: hidden;
+                    }
+            
+                    .work-card-writing {
+                        background: linear-gradient(135deg, var(--lavender-mist), var(--dusty-rose));
+                    }
+            
+                    .work-card-photo {
+                        background: linear-gradient(135deg, var(--soft-sage), var(--warm-beige));
+                    }
+            
+                    .work-card-video {
+                        background: linear-gradient(135deg, var(--dusty-rose), var(--lavender-mist));
+                    }
+            
+                    .work-card-icon {
+                        position: absolute;
+                        top: 50%;
+                        left: 50%;
+                        transform: translate(-50%, -50%);
+                        font-size: 3rem;
+                        color: var(--charcoal);
+                        opacity: 0.7;
+                    }
+            
+                    .work-card-content {
+                        padding: 40px 30px;
+                    }
+            
+                    .work-card-title {
+                        font-family: 'Cormorant Garamond', serif;
+                        font-size: 1.6rem;
+                        color: var(--charcoal);
+                        margin-bottom: 15px;
+                        font-weight: 400;
+                    }
+            
+                    .work-card-description {
+                        font-size: 0.95rem;
+                        color: var(--soft-gray);
+                        margin-bottom: 25px;
+                        line-height: 1.6;
+                    }
+            
+                    .work-link {
+                        color: var(--sage-green);
+                        text-decoration: none;
+                        font-weight: 400;
+                        letter-spacing: 0.5px;
+                        text-transform: uppercase;
+                        font-size: 0.85rem;
+                        border-bottom: 1px solid transparent;
+                        transition: all 0.3s ease;
+                    }
+            
+                    .work-link:hover {
+                        color: var(--dusty-pink);
+                        border-bottom-color: var(--dusty-pink);
+                    }
+            
+                    .contact-section {
+                        background: var(--soft-sage);
+                        padding: 100px 0;
+                    }
+            
+                    .contact-container {
+                        max-width: 600px;
+                        margin: 0 auto;
+                        text-align: center;
+                    }
+            
+                    .contact-info {
+                        margin-bottom: 3rem;
+                    }
+            
+                    .contact-item {
+                        display: block;
+                        margin-bottom: 1rem;
+                        color: var(--charcoal);
+                        text-decoration: none;
+                        font-size: 1rem;
+                        transition: color 0.3s ease;
+                    }
+            
+                    .contact-item:hover {
+                        color: var(--dusty-pink);
+                    }
+            
+                    .contact-item i {
+                        width: 20px;
+                        margin-right: 10px;
+                    }
+            
+                    .social-links {
+                        display: flex;
+                        justify-content: center;
+                        gap: 1.5rem;
+                        margin-top: 2rem;
+                    }
+            
+                    .social-link {
+                        width: 45px;
+                        height: 45px;
+                        background: white;
+                        border-radius: 50%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        color: var(--charcoal);
+                        text-decoration: none;
+                        transition: all 0.3s ease;
+                        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+                    }
+            
+                    .social-link:hover {
+                        background: var(--sage-green);
+                        color: white;
+                        transform: translateY(-2px);
+                        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+                    }
+            
+                    .navbar {
+                        position: fixed;
+                        top: 0;
+                        width: 100%;
+                        z-index: 1000;
+                        transition: all 0.3s ease;
+                        background: transparent !important;
+                        padding: 20px 0;
+                    }
+            
+                    .navbar.scrolled {
+                        background: rgba(250, 248, 243, 0.95) !important;
+                        backdrop-filter: blur(10px);
+                        box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+                        padding: 15px 0;
+                    }
+            
+                    .navbar-nav .nav-link {
+                        color: var(--charcoal) !important;
+                        font-weight: 400;
+                        transition: color 0.3s ease;
+                        letter-spacing: 0.5px;
+                        margin: 0 15px;
+                    }
+            
+                    .navbar-nav .nav-link:hover {
+                        color: var(--sage-green) !important;
+                    }
+            
+                    .navbar-brand {
+                        font-family: 'Cormorant Garamond', serif;
+                        font-weight: 400;
+                        font-size: 1.8rem;
+                        color: var(--charcoal) !important;
+                        letter-spacing: 1px;
+                    }
+            
+                    .navbar-toggler {
+                        border: none;
+                        padding: 0;
+                    }
+            
+                    .navbar-toggler:focus {
+                        box-shadow: none;
+                    }
+            
+                    @media (max-width: 768px) {
+                        .hero-title {
+                            font-size: 3rem;
+                        }
+                        
+                        .hero-subtitle {
+                            font-size: 1rem;
+                        }
+                        
+                        .bio-container {
+                            padding: 40px 30px;
+                        }
+                        
+                        .work-grid {
+                            grid-template-columns: 1fr;
+                        }
+                    }
+            
+                    .fade-in {
+                        opacity: 0;
+                        transform: translateY(40px);
+                        transition: all 0.8s ease;
+                    }
+            
+                    .fade-in.visible {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+            
+                    .stagger-delay-1 { transition-delay: 0.1s; }
+                    .stagger-delay-2 { transition-delay: 0.2s; }
+                    .stagger-delay-3 { transition-delay: 0.3s; }
+            
+                    /* Custom scrollbar */
+                    ::-webkit-scrollbar {
+                        width: 8px;
+                    }
+            
+                    ::-webkit-scrollbar-track {
+                        background: var(--primary-cream);
+                    }
+            
+                    ::-webkit-scrollbar-thumb {
+                        background: var(--sage-green);
+                        border-radius: 4px;
+                    }
+            
+                    ::-webkit-scrollbar-thumb:hover {
+                        background: var(--dusty-pink);
+                    }
+                </style>
+            </head>
+            <body>
+                <!-- Navigation -->
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container">
+                        <a class="navbar-brand" href="#home">Mallory Evans</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                            <i class="fas fa-bars" style="color: var(--charcoal);"></i>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#home">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#about">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#work">Portfolio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#projects">Projects</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#resume">Resume</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#contact">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            
+                <!-- Hero Section -->
+                <section id="home" class="hero-section">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 hero-content">
+                                <h1 class="hero-title fade-in">Mallory Evans</h1>
+                                <div class="divider-line fade-in stagger-delay-1"></div>
+                                <p class="hero-subtitle fade-in stagger-delay-2">Journalism • Magazine Writing and Editing</p>
+                                <a href="#work" class="cta-button fade-in stagger-delay-3">Explore Portfolio</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            
+                <!-- About Section -->
+                <section id="about" class="bio-section">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-10">
+                                <h2 class="section-title fade-in">About</h2>
+                                <div class="bio-container fade-in">
+                                    <p class="bio-text">I am a graduate student at the Medill School of Journalism at Northwestern University studying under the magazine specialization. With interests in editing and rhetorical composition, I am seeking a career in the magazine or newspaper publishing industries. My preferred beats include culture and lifestyle topics, such as fashion, beauty, travel and trends, as well as feature writing and profiles.</p>
+                                    
+                                    <p class="bio-text">Working for a regional magazine, Northern Virginia Magazine, and James Madison University's newspaper, The Breeze, revealed the complexities and rewards of the writing process that I find fulfilling and invaluable to editing and journalism.</p>
+                                    
+                                    <p class="bio-text">I purposefully collaborate with writers and editors to form organized workflows in order to ensure successful publications. In every setting, I strive to pursue an unwavering commitment to the achievement of my goals, acknowledging that perseverance is required for growth and success.</p>
+                                  
+                                  
+                                  <img src="https://media.licdn.com/dms/image/v2/D4E03AQHvOY1W9t_NQA/profile-displayphoto-shrink_200_200/B4EZZevDUyHkAY-/0/1745346115294?e=2147483647&v=beta&t=7QxkFaRViRLQuGTFQArIb3_su7jb_jIy3kSHSwyStGM" alt="Professional Headshot April 2025">
+                              
+                                  
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            
+                <!-- Work Section -->
+                <section id="work" class="work-section">
+                    <div class="container">
+                        <h2 class="section-title fade-in">Portfolio</h2>
+                        
+                        <div class="work-grid">
+                            <div class="work-card fade-in stagger-delay-1">
+                                <div class="work-card-image work-card-writing">
+                                    <div class="work-card-icon">
+                                        <i class="fas fa-feather-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="work-card-content">
+                                    <h3 class="work-card-title">Work Samples</h3>
+                                    <p class="work-card-description">A curated collection of articles, research essays, feature pieces and editorial work from coursework at Northwestern University and James Madison University.</p>
+                                   <p class="work-card-description">Roles: researcher, interviewer, writer, editor</p>
+                                  <p class="work-card-description">Dates: 2021–present</p>
+                                  
+                                    <a href="https://docs.google.com/document/d/1QBJbI-GsT03bqSEXAcwsN3-zF_6Y7FEkmSmOyccwE3A/edit?usp=sharing" class="work-link">View Writing Clips</a>
+                                </div>
+                            </div>
+                            
+                            <div class="work-card fade-in stagger-delay-2">
+                                <div class="work-card-image work-card-photo">
+                                    <div class="work-card-icon">
+                                        <i class="fas fa-feather-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="work-card-content">
+                                    <h3 class="work-card-title">Northern Virginia Magazine</h3>
+                                    <p class="work-card-description">An archive of all stories I write, report and edit to publish on this publication's website, as well as its monthly print release. Includes event round-ups, business highlights, feature stories and real estate pieces.
+            </p>
+                                  <p class="work-card-description">Roles: researcher, interviewer, writer, editor</p>
+                                  <p class="work-card-description">Dates: May 2024–present</p>
+                                    <a href="https://northernvirginiamag.com/author/mevans/" class="work-link">View Articles</a>
+                                </div>
+                            </div>
+                          
+                            
+                            <div class="work-card fade-in stagger-delay-3">
+                                <div class="work-card-image work-card-video">
+                                    <div class="work-card-icon">
+                                        <i class="fas fa-feather-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="work-card-content">
+                                    <h3 class="work-card-title">The Breeze</h3>
+                                    <p class="work-card-description">During my senior year at James Madison University's newspaper, I served as a copy editor to review all news, sports, culture and opinion stories before publication both online and in print. I previously served as a culture section staff writer during my junior year, covering campus events and writing entertainment reviews.
+            </p>
+                                  <p class="work-card-description">Roles: copy editor, reporter, interviewer, writer, editor</p>
+                                  <p class="work-card-description">Dates: May 2023–April 2025</p>
+                                    <a href="https://www.breezejmu.org/search/?tncms_csrf_token=52c98bee902f7c4e6a4702bbf5b803b062bd1f21300756eba7bcf546a77e6549.97b0756e46f3830211c1&f=html&t=article%2Ccollection%2Cvideo%2Cyoutube&s=start_time&sd=desc&l=25&nsa=eedition&q=Mallory+Evans&nk=%23tncen" class="work-link">View Stories</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            
+                <!-- Projects Section -->
+                <section id="projects" class="projects-section">
+                    <div class="container">
+                        <h2 class="section-title fade-in">Projects</h2>
+                        
+                        <div class="row justify-content-center">
+                            <div class="col-lg-10">
+                                <div class="project-item fade-in">
+                                    <h3 class="project-title">Honors Capstone Thesis</h3>
+                                    <div class="project-meta">James Madison University • Spring 2025</div>
+                                    <p class="project-description">•	Examined censorship of literature in educational settings – specifically, rhetorical trends of books that were previously and are currently censored – and how it limits what students can learn and relate to.<p>
+            
+                                  <p>•	Composed a thesis and created a three-tiered project with an interview archival website with teachers and librarians, a campus-wide student survey and a social media investigation of three censored books.</p>
+                                  
+                                    <div class="project-tags">
+                                        <span class="project-tag">Research</span>
+                                        <span class="project-tag">Interviewing</span>
+                                        <span class="project-tag">Rhetorical Analysis and Editing</span>
+                                    </div>
+                                  
+                                  
+                                <div class="project-meta"> </div> 
+                                  
+                                  <p>
+                                  <a href="https://docs.google.com/document/d/1ITTsqe3lTWkK2L9dx4yJjwz9wRQGaJg1ZIHd2UxBeiQ/edit?usp=sharing" class="work-link">View Thesis</a> 
+                                  </p>
+                                  
+                                  
+                                  
+                                  
+                                 
+                                  
+                                </div>
+            
+                               
+            
+                           
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            
+                <!-- Resume Section -->
+                <section id="resume" class="resume-section">
+                    <div class="container">
+                        <h2 class="section-title fade-in">Resume</h2>
+                        
+                        <div class="resume-container fade-in">
+                            <div class="resume-header">
+                                <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; margin-bottom: 10px;">Mallory Evans</h3>
+                                <p style="color: var(--soft-gray);">Magazine Journalist & Editorial Professional</p>
+                            </div>
+                          
+                            <div class="resume-category">
+                                <div class="text-center">
+                                <a href="https://brown-worthy-tarantula-698.mypinata.cloud/ipfs/bafkreifop74inkhjlfmezi2jge67gc3v55itewfr3nkx4efehfdqzbm5pe" class="download-resume-btn"><i class="fas fa-download"></i> Download Full Resume</a>
+                            </div>
+                                <div class="resume-item">
+                                   
+                                </div>
+                                
+                            <div class="resume-category">
+                                <h4 class="resume-category-title">Key Skills</h4>
+                                <div class="resume-item">
+                                    <p class="resume-item-description">Copy Editing • AP Style • Adobe Creative Suite • Microsoft Office • InDesign • Yoast SEO • Active Campaign • Wix Website Builder • Multimedia Storytelling</p>
+                                </div>
+                            </div>
+            
+                        </div>
+                    </div>
+                </section>
+            
+                <!-- Contact Section -->
+                <section id="contact" class="contact-section">
+                    <div class="container">
+                        <div class="contact-container">
+                            <h2 class="section-title fade-in" style="color: var(--charcoal);">Let's Connect</h2>
+                            
+                            <div class="contact-info fade-in">
+                                <a href="mailto:mallory.evans@email.com" class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    malloryevans2026@u.northwestern.edu
+                                </a>
+                                <a href="tel:+1234567890" class="contact-item">
+                                    <i class="fas fa-phone"></i>
+                                    (703) 774-6414
+                                </a>
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    Chicago, Illinois
+                                </div>
+                            </div>
+                            
+                            <div class="divider-line" style="background: var(--charcoal);"></div>
+                            
+                            <div class="social-links fade-in">
+                                
+                                <a href="https://www.linkedin.com/in/mallory-evans-a49233231/" class="social-link" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="https://instagram.com/malloryevans" class="social-link" target="_blank">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            
+                <!-- Footer -->
+                <footer>
+                    <div class="container">
+                        <div class="footer-content">
+                            <div class="footer-brand">Mallory Evans</div>
+                            <div class="footer-links">
+                                <a href="#home" class="footer-link">Home</a>
+                                <a href="#about" class="footer-link">About</a>
+                                <a href="#work" class="footer-link">Portfolio</a>
+                                <a href="#projects" class="footer-link">Projects</a>
+                                <a href="#resume" class="footer-link">Resume</a>
+                                <a href="#contact" class="footer-link">Contact</a>
+                            </div>
+                            <div class="footer-divider"></div>
+                            <p class="footer-copyright">© 2025 Mallory Evans. Last updated September 26, 2025. All rights reserved.</p>
+                          
+                          <p class="footer-copyright">AI Disclosure: This page was built by me. I used generative AI for brainstorming a layout, drafting microcopy, creating alt-text drafts and producing a starter template I then edited; all content was reviewed and edited by me.</p>
+                        </div>
+                    </div>
+                </footer>
+            
+                <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+                <script>
+                    // Navbar scroll effect
+                    window.addEventListener('scroll', function() {
+                        const navbar = document.querySelector('.navbar');
+                        if (window.scrollY > 100) {
+                            navbar.classList.add('scrolled');
+                        } else {
+                            navbar.classList.remove('scrolled');
+                        }
+                    });
+            
+                    // Smooth scrolling for navigation links
+                    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                        anchor.addEventListener('click', function (e) {
+                            e.preventDefault();
+                            const target = document.querySelector(this.getAttribute('href'));
+                            if (target) {
+                                target.scrollIntoView({
+                                    behavior: 'smooth',
+                                    block: 'start'
+                                });
+                            }
+                        });
+                    });
+            
+                    // Intersection Observer for fade-in animations
+                    const observerOptions = {
+                        threshold: 0.15,
+                        rootMargin: '0px 0px -50px 0px'
+                    };
+            
+                    const observer = new IntersectionObserver(function(entries) {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add('visible');
+                            }
+                        });
+                    }, observerOptions);
+            
+                    // Observe all elements with fade-in class
+                    document.querySelectorAll('.fade-in').forEach(el => {
+                        observer.observe(el);
+                    });
+            
+                    // Initialize hero elements as visible with staggered timing
+                    setTimeout(() => {
+                        document.querySelectorAll('.hero-section .fade-in').forEach((el, index) => {
+                            setTimeout(() => {
+                                el.classList.add('visible');
+                            }, index * 200);
+                        });
+                    }, 300);
+            
+                    // Parallax effect for hero section
+                    window.addEventListener('scroll', function() {
+                        const scrolled = window.pageYOffset;
+                        const parallax = document.querySelector('.hero-section');
+                        const speed = scrolled * 0.5;
+                        
+                        if (parallax && scrolled < window.innerHeight) {
+                            parallax.style.transform = `translateY(${speed}px)`;
+                        }
+                    });
+                </script>
+            </body>
+            </html>
+            
+    </body>
+</html>
